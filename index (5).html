@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afghan Families: A Welcome Toolkit for Community Groups</title>
+<meta name="description" content="An educational toolkit for mosques, volunteer networks, and small nonprofits supporting Afghan families in the United States. University of Pennsylvania Law School, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#15222a; --ink2:#22333d; --cream:#f9f6f0; --card:#f3eee5; --card2:#ece5da; --line:#e2dccf;
+  --gold:#f0c93a; --red:#b3262f; --green:#5f9e3e; --blue:#3f8fc4; --umber:#7a4a1e;
+  --text:#2c2a26; --muted:#6b655b;
+  --serif:'Newsreader',Georgia,serif; --display:'Playfair Display',Georgia,serif; --mono:'Space Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font-family:var(--serif);font-size:18px;line-height:1.7}
+a{color:var(--red);font-weight:600}
+a:hover{color:var(--ink)}
+p{margin:0 0 1.1em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 36px}
+@media(max-width:600px){.wrap{padding:0 20px}}
+.kick{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 .6em;display:block}
+h1,h2,h3,h4{font-family:var(--display);color:var(--ink);line-height:1.2;margin:0}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:700;padding-bottom:.55em;border-bottom:2px solid var(--line);margin-bottom:1em}
+h3{font-size:1.4rem;font-weight:400;font-style:italic;margin:1.9em 0 .7em}
+h4{font-size:1.1rem;font-weight:700}
+
+/* header */
+header.top{background:var(--ink);color:#fff;padding:38px 0 40px}
+header.top .mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.17em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+header.top h1{color:#faf6ee;font-size:clamp(2.2rem,6vw,3.8rem);font-weight:700}
+header.top h1 em{color:var(--gold);font-weight:700}
+header.top p{font-style:italic;color:#d9cfb8;max-width:42em;margin:16px 0 0;font-size:1.08rem;line-height:1.6}
+.band{background:var(--red);color:#fff;text-align:center;padding:9px 12px;font-family:'Noto Naskh Arabic',serif;font-size:1.35rem;font-weight:700;letter-spacing:.04em}
+.band span{margin:0 18px;opacity:.7}
+.band .en{font-family:'Newsreader',Georgia,serif;font-style:normal;font-weight:700;font-size:1.25rem;letter-spacing:.02em;margin:0 18px}
+
+/* tabs */
+nav.tabs{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.05);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav.tabs .in{display:flex;max-width:1180px;margin:0 auto;padding:0 8px}
+nav.tabs button{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#4d483f;background:none;border:0;border-bottom:2px solid transparent;padding:17px 16px 15px;cursor:pointer;flex:none}
+nav.tabs button:hover{color:var(--red)}
+nav.tabs button.active{color:var(--red);font-weight:700;border-bottom-color:var(--red)}
+
+.page{display:none}
+.page.show{display:block}
+.page > .wrap{padding-top:54px;padding-bottom:64px}
+.sec{margin-top:54px}
+
+/* boxes */
+.note{background:#2c6f87;color:#fff;border-radius:3px;padding:30px 44px 20px;margin:0 0 54px;position:relative}
+.note::before{content:"\201C";font-family:var(--display);font-size:7rem;position:absolute;left:12px;top:-6px;line-height:1;color:rgba(255,255,255,.14)}
+.note .kick{color:var(--gold)}
+.note a{color:var(--gold)}
+.call{background:var(--card2);border-left:5px solid var(--gold);border-radius:3px;padding:20px 26px;margin:28px 0}
+.call .kick{font-size:.66rem;color:var(--umber);margin-bottom:.4em}
+.call p{font-style:italic;margin:0 0 .7em}.call p:last-child{margin:0}
+.call.red{border-color:var(--red)}.call.red .kick{color:var(--red)}
+.call.green{border-color:var(--green)}.call.green .kick{color:#4b7f31}
+.call.blue{border-color:var(--blue)}.call.blue .kick{color:#2c6f98}
+.call.solid{background:var(--red);color:#fff;border:0;border-radius:3px}.call.solid .kick{color:var(--gold)}.call.solid p{font-style:normal}
+.call.solid a{color:var(--gold)}
+.quote{background:var(--card2);border-left:5px solid var(--gold);padding:22px 28px;margin:30px 0}
+.quote p{font-family:var(--display);font-style:italic;font-size:1.2rem;line-height:1.55;color:var(--ink);margin:0}
+.quote cite{display:block;font-family:var(--mono);font-style:normal;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+
+/* cols */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.cols-main{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:start}
+@media(max-width:860px){.two,.cols-main{grid-template-columns:1fr;gap:20px}}
+
+/* dark panel */
+.panel{background:var(--ink);color:#d9cfb8;padding:30px 32px;border-radius:3px}
+.panel .stat{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid rgba(240,201,58,.22)}
+.panel .stat:last-child{border:0;margin:0;padding:0}
+.big{font-family:var(--display);font-weight:700;color:var(--gold);font-size:2.7rem;line-height:1}
+.lbl{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#e9e0c9;margin:8px 0 6px}
+.panel p{font-size:.93rem;line-height:1.5;margin:0;color:#c9bfa8}
+
+/* numbered cards */
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:22px}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:26px}
+.tc .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;font-family:var(--mono);font-weight:700;font-size:.9rem;color:var(--ink);margin-bottom:16px}
+.tc:nth-child(1) .n{background:var(--blue)}.tc:nth-child(2) .n{background:var(--green)}.tc:nth-child(3) .n{background:var(--gold)}.tc:nth-child(4) .n{background:var(--red);color:#fff}
+.tc h4{margin-bottom:.5em}
+.tc p,.tc ul{font-size:.95rem;color:#55504a;margin:0}
+.tc ul{padding-left:18px}
+.tc.dark{background:var(--ink);border-color:var(--ink);color:#d9cfb8}.tc.dark h4{color:var(--gold);font-style:italic;font-weight:600;text-align:center}.tc.dark p{color:#d9cfb8}
+
+/* phase / path cards */
+.phase{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:3px;padding:22px 26px 6px;margin:0 0 16px}
+.phase .top{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:.5em}
+.phase .top .kick{margin:0;color:var(--red)}
+.phase h4{font-size:1.15rem}
+.phase p{font-size:.97rem;color:#4a463f}
+.phase b.q{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.1em}
+.phase.s-red{border-left-color:var(--red)}.phase.s-umber{border-left-color:var(--umber)}.phase.s-green{border-left-color:var(--green)}.phase.s-blue{border-left-color:var(--blue)}.phase.s-gray{border-left-color:#7b7f86}.phase.s-gold{border-left-color:var(--gold)}
+.phase.s-umber .top .kick{color:var(--umber)}.phase.s-green .top .kick{color:#4b7f31}.phase.s-blue .top .kick{color:#2c6f98}.phase.s-gray .top .kick{color:#5d6168}
+
+/* table */
+table.rec{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0 0}
+table.rec th{background:var(--ink);color:var(--gold);font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;text-align:left;padding:13px 16px}
+table.rec td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+table.rec tr:nth-child(even) td{background:#f4efe6}
+table.rec td:first-child{font-weight:600;white-space:nowrap}
+.pill{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.pill.a{background:#fbe8e8;color:#a52530}.pill.b{background:#fbf0d4;color:#7a5410}.pill.c{background:#e5e8ee;color:#3c4452}.pill.d{background:#efe3f0;color:#6b3a6e}
+@media(max-width:640px){table.rec td:first-child{white-space:normal}}
+.tw{overflow-x:auto}
+
+/* switcher */
+.sw{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:24px}
+.sw .tb{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:22px}
+.sw .tb button{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:var(--cream);border:1px solid var(--line);border-bottom:3px solid transparent;border-radius:3px;padding:14px;cursor:pointer;color:#3b3731}
+.sw .tb button.on{border-bottom-color:var(--red);color:var(--red);font-weight:700}
+.sw .pane{display:none}.sw .pane.on{display:block}
+.row{display:grid;grid-template-columns:200px 1fr;gap:26px;padding:18px 0;border-top:1px solid var(--line);align-items:center}
+.row:first-child{border-top:0;padding-top:4px}
+.row .big{color:var(--red);font-size:2.3rem}
+.row p{margin:0;font-size:.97rem;line-height:1.55}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:6px}}
+.bars{margin:12px 0 0;display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:130px 1fr 52px;gap:12px;align-items:center;font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+.bar i{display:block;height:11px;background:#e7e0d2;border-radius:6px;overflow:hidden}
+.bar i b{display:block;height:100%;border-radius:6px;transform-origin:left;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.bar .c1{background:var(--blue)}.bar .c2{background:var(--green)}.bar .c3{background:var(--red)}
+@media(max-width:560px){.bar{grid-template-columns:90px 1fr 44px}}
+
+/* disclosures */
+details.src{margin:18px 0 0;font-size:.92rem}
+details.src summary{cursor:pointer;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+details.src ul{margin:10px 0 0;padding-left:20px;color:#58534b}
+details.who{border-top:1px solid var(--line)}
+details.who:last-of-type{border-bottom:1px solid var(--line)}
+details.who summary{cursor:pointer;list-style:none;padding:16px 0;font-family:var(--display);font-weight:700;font-size:1.12rem;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+details.who summary::-webkit-details-marker{display:none}
+details.who summary::after{content:"+";font-family:var(--mono);color:var(--red)}
+details.who[open] summary::after{content:"\2212"}
+details.who .b{padding:0 0 10px}
+
+/* lists */
+ol.res,ul.res{list-style:none;padding:0;margin:0}
+ul.res li{padding:7px 0 7px 22px;position:relative;line-height:1.5}
+ul.res li p{margin:0}
+ul.res li::before{content:"";position:absolute;left:4px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--red)}
+ul.res li b{color:var(--ink)}
+.dir{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.dir div{background:var(--card);border-left:4px solid var(--blue);padding:14px 18px;font-size:.95rem;line-height:1.5}
+.dir div b a{text-decoration:none;border-bottom:2px solid var(--gold)}
+.dir div b{display:block;font-family:var(--display);color:var(--ink);font-size:1.02rem;margin-bottom:2px}
+ol.stp{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.stp li{counter-increment:s;padding:8px 0 8px 40px;position:relative}
+
+ol.stp li::before{content:counter(s);position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--gold);font-family:var(--mono);font-size:.75rem;font-weight:700;display:grid;place-items:center}
+
+/* glossary */
+input.find{width:100%;font:inherit;font-size:1rem;padding:12px 16px;border:1px solid #cfc7b6;border-radius:3px;background:#fff;margin-bottom:22px}
+input.find:focus{outline:2px solid var(--blue);outline-offset:1px}
+.gl{border-top:1px solid var(--line);padding:16px 0}
+.gl h4{color:var(--red);font-style:italic;font-weight:600;margin-bottom:.3em}
+.gl p{margin:0;font-size:.98rem}
+
+/* checklist */
+.chk label{display:flex;gap:12px;padding:9px 0;border-top:1px dashed #d8d0bf;cursor:pointer;font-size:.97rem;line-height:1.5}
+.chk label:first-of-type{border-top:0}
+.chk input{margin-top:5px;accent-color:var(--red);width:17px;height:17px;flex:none}
+.chk input:checked + span{color:#8b857a;text-decoration:line-through}
+.prog{height:8px;background:#e5decf;border-radius:5px;overflow:hidden;margin:6px 0 8px}
+.prog i{display:block;height:100%;width:0;background:var(--green);transition:width .4s}
+
+
+/* horizontal timeline */
+.tlwrap{background:var(--ink);color:#f1ead7;border-radius:3px;padding:34px 22px 30px;margin:30px 0 34px;overflow:hidden}
+.tlwrap .tlh{font-family:var(--display);font-style:normal;font-weight:700;color:#faf6ee;font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 .25em}
+.tlwrap .tls{font-style:italic;color:#c9bfa8;margin:0 0 10px;font-size:1rem}
+ol.tl{list-style:none;margin:0;padding:0 5.5%;display:flex;position:relative}
+ol.tl::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(255,255,255,.85)}
+ol.tl li{flex:1;position:relative;height:350px}
+ol.tl li::before{content:"";position:absolute;left:50%;top:50%;width:15px;height:15px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;z-index:2}
+ol.tl li::after{content:"";position:absolute;left:50%;width:2px;margin-left:-1px;background:#fff}
+ol.tl li.up::after{bottom:50%;height:32px}
+ol.tl li.dn::after{top:50%;height:32px}
+ol.tl .tx{position:absolute;left:-50%;width:200%;text-align:center;padding:0 7px}
+ol.tl li.up .tx{bottom:calc(50% + 40px)}
+ol.tl li.dn .tx{top:calc(50% + 40px)}
+ol.tl b{display:block;font-family:var(--display);color:var(--gold);font-size:1.15rem;margin-bottom:5px}
+ol.tl span{display:block;font-size:.9rem;line-height:1.45;color:#ece4cf}
+@media(max-width:900px){
+  ol.tl{display:block;padding:0 0 0 26px}
+  ol.tl::before{left:6px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  ol.tl li{height:auto;padding:0 0 22px 22px}
+  ol.tl li::before{left:-26px;top:5px;margin:0}
+  ol.tl li::after{display:none}
+  ol.tl .tx{position:static;width:auto;text-align:left;padding:0}
+}
+
+
+/* route map */
+figure.rmap{background:var(--ink);box-shadow:none;border-radius:3px;margin:0 0 34px;padding:22px 22px 0;overflow:visible}
+figure.rmap::after{display:none}
+.rm-stage{position:relative;line-height:0}
+.rm-stage img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:none}
+.rm-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mk{position:absolute;z-index:2;transform:translate(-50%,-50%);width:clamp(15px,1.9vw,24px);height:clamp(15px,1.9vw,24px);border-radius:50%;background:var(--cream);color:var(--ink);font-family:var(--mono);font-weight:700;font-size:clamp(.55rem,1vw,.75rem);display:grid;place-items:center;line-height:1;box-shadow:0 0 0 2px var(--ink)}
+.origin{position:absolute;width:clamp(10px,1.4vw,16px);height:clamp(10px,1.4vw,16px);transform:translate(-50%,-50%);border-radius:50%;background:var(--gold);z-index:1}
+.origin::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--gold);opacity:.5;animation:ping 2.2s ease-out infinite}
+@keyframes ping{from{transform:scale(.6);opacity:.8}to{transform:scale(2.2);opacity:0}}
+.origin-l{position:absolute;transform:translate(0,-50%);font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;line-height:1}
+@media(max-width:640px){.origin-l{display:none}}
+.rm-key{list-style:none;counter-reset:k;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 28px}
+.rm-key li{counter-increment:k;position:relative;padding:0 0 0 38px;color:#d9cfb8;font-size:.92rem;line-height:1.5}
+.rm-key li::before{content:counter(k);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--cream);color:var(--ink);font-family:var(--mono);font-weight:700;font-size:.72rem;display:grid;place-items:center}
+.rm-key b{display:block;color:var(--gold);font-family:var(--display);font-size:1rem;margin-bottom:1px}
+figure.rmap figcaption{background:none;color:#a99f88;font-style:italic;font-size:.85rem;padding:18px 0 20px;border-top:1px solid rgba(240,201,58,.2);margin-top:18px}
+@media(prefers-reduced-motion:reduce){.origin::after{animation:none}}
+
+
+/* refugee split */
+.refugee{background:var(--ink);border:0;color:#d9cfb8;padding:26px 26px 20px}
+.refugee .kick{color:var(--gold)}
+.rs-head{display:flex;gap:18px;align-items:center;margin:2px 0 22px}
+.rs-head .big{font-size:clamp(2.6rem,6vw,4rem);color:var(--gold)}
+.rs-head span:last-child{font-size:1.02rem;line-height:1.45;max-width:30em}
+.stack{display:flex;gap:3px;height:92px}
+.seg{display:flex;flex-direction:column;justify-content:center;padding:0 clamp(8px,1.6vw,18px);overflow:hidden;transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+.seg b{font-family:var(--display);font-size:clamp(.82rem,1.7vw,1.15rem)}
+.seg span{font-family:var(--mono);font-size:clamp(.66rem,1.3vw,.85rem);letter-spacing:.06em}
+.seg.s1{background:var(--red);color:#fff;border-radius:3px 0 0 3px}
+.seg.s2{background:var(--gold);color:var(--ink)}
+.seg.s3{background:#47616e;color:#e8e0cc;border-radius:0 3px 3px 0}
+.brace{margin-top:8px;border:2px solid rgba(240,201,58,.55);border-top:0;height:16px;position:relative;border-radius:0 0 4px 4px}
+.brace span{position:absolute;left:50%;top:22px;transform:translateX(-50%);white-space:nowrap;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.rs-note{font-size:.85rem;color:#a99f88;font-style:italic;margin:52px 0 0}
+@media(max-width:600px){.brace span{white-space:normal;text-align:center;width:90%}.rs-note{margin-top:66px}.rs-head{flex-direction:column;align-items:flex-start;gap:4px}}
+
+/* figures (for photos) */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+figure{margin:0;background:var(--card);border-radius:6px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+figure img{display:block;width:100%;height:220px;object-fit:cover}
+figure::after{content:"";display:block;height:8px;background:linear-gradient(90deg,var(--ink) 0 33%,var(--red) 33% 66%,var(--green) 66%)}
+figure.map img{height:auto;max-height:none;object-fit:contain;background:#fff}
+figure.map{margin:0 0 30px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+
+figure.ph{margin:26px 0}
+figure.ph img{height:auto;max-height:380px}
+figure.ph .cr{display:block;margin-top:6px;font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.04em;color:#8a8372}
+figure.ph .cr a{color:inherit}
+.figs figure.ph{margin:0}
+
+.phr{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;background:var(--ink);border-radius:3px;margin:26px 0 8px;color:#f4efe3}
+.phr>div{padding:20px 22px;box-shadow:inset -1px 0 0 rgba(240,201,58,.2),inset 0 -1px 0 rgba(240,201,58,.2)}
+.phr .en{font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px}
+.phr .ar{font-family:'Noto Naskh Arabic',serif;font-size:1.5rem;font-weight:700;line-height:1.5;display:block;direction:rtl;text-align:left}
+.phr .tr{font-style:italic;font-size:.92rem;color:#cfc6b0;display:block;margin-bottom:8px}
+.phr .lg{font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.1em;color:#8fa0a8;text-transform:uppercase}
+.phrnote{font-size:.82rem;color:#8a8372;font-style:italic;margin:0 0 26px}
+
+.tr8{background:var(--ink);color:#f4efe3;border-radius:3px;margin:26px 0 8px;padding:22px 24px}
+.tr8 .en,.tr8-ph{font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.tr8-top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.tr8-lang{display:inline-flex;border:1px solid rgba(240,201,58,.5);border-radius:3px;overflow:hidden}
+.tr8-lang button{background:none;border:0;color:#f4efe3;font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;cursor:pointer}
+.tr8-lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink);font-weight:700}
+.tr8-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tr8-chips button{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#f4efe3;font-family:'Newsreader',Georgia,serif;font-size:.95rem;padding:7px 13px;border-radius:2px;cursor:pointer}
+.tr8-chips button:hover{border-color:var(--gold)}
+.tr8-chips button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.tr8-out{border-top:1px solid rgba(240,201,58,.25);padding-top:18px}
+.tr8-ar{display:block;font-family:'Noto Naskh Arabic',serif;font-size:2.3rem;font-weight:700;line-height:1.5;margin:6px 0 2px;text-align:left}
+.tr8-rom{display:block;font-style:italic;font-size:1.05rem;color:#e6dfcc}
+.tr8-snd{display:block;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.04em;color:var(--gold);margin:8px 0 14px}
+.tr8-play{background:var(--gold);color:var(--ink);border:0;border-radius:2px;font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:9px 16px;cursor:pointer}
+.tr8-play[disabled]{opacity:.4;cursor:not-allowed}
+.tr8-msg{display:block;font-size:.8rem;color:#a99f88;font-style:italic;margin-top:8px}
+figcaption{padding:14px 18px 18px;font-size:.9rem;line-height:1.5;color:#55504a}
+
+.pager{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:56px;padding-top:22px;border-top:2px solid var(--line)}
+.pager button{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:var(--gold);border:0;padding:13px 20px;border-radius:2px;cursor:pointer}
+.pager button:hover{background:var(--red);color:#fff}
+
+footer{background:var(--ink);color:#bdb39b;text-align:center;padding:30px 20px 34px;font-family:var(--mono);font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;line-height:2}
+footer .dari{font-family:'Noto Naskh Arabic',serif;font-size:1.15rem;color:var(--gold);letter-spacing:.03em;text-transform:none}
+footer a{color:var(--gold);font-weight:400}
+footer .legal{max-width:46em;margin:10px auto 0;text-transform:none;letter-spacing:.02em;font-family:var(--serif);font-size:.92rem;line-height:1.55;color:#a79d86}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+@media print{nav.tabs,.pager{display:none}.page{display:block!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="mono">A toolkit for community groups &nbsp;·&nbsp; 2026</div>
+    <h1><em>Afghan</em> Families: A Welcome Toolkit</h1>
+    <p>How to support Afghan families rebuilding their lives in the United States.<br>What does “welcome” mean when the legal pathways are closing?</p>
+  </div>
+</header>
+<div class="band" aria-label="Welcome, in Dari, Pashto and English"><span lang="fa" dir="rtl">خوش آمدید</span><span>·</span><span lang="ps" dir="rtl">ښه راغلاست</span><span>·</span><span class="en" lang="en" dir="ltr">Welcome</span></div>
+
+<nav class="tabs" aria-label="Main sections"><div class="in">
+  <button data-go="home">Home</button>
+  <button data-go="background">Background</button>
+  <button data-go="legal">Legal Framework</button>
+  <button data-go="legalhelp">Finding Legal Help</button>
+  <button data-go="needs">Basic Needs</button>
+  <button data-go="health">Health &amp; Trauma Care</button>
+  <button data-go="work">Work &amp; School</button>
+  <button data-go="language">Language</button>
+</div></nav>
+
+<main id="main">
+
+<!-- HOME -->
+<div class="page" id="page-home"><div class="wrap">
+  <div class="note">
+    <span class="kick">A note on this toolkit</span>
+    <p>This toolkit helps mosques, volunteer networks, and small nonprofits support Afghan families rebuilding their lives in the United States. Many of these families arrived legally and were welcomed by the U.S. government, and yet most still have no permanent status today.</p>
+    <p>It covers why families fled, how the legal system treats them now, and concrete things your group can do. It was produced in 2026 by law students at the University of Pennsylvania. It is general information, not legal advice. For more help, <a href="https://www.immigrationadvocates.org/nonprofit/legaldirectory/" target="_blank" rel="noopener">see the Immigration Advocates Network legal directory</a>.</p>
+  </div>
+
+  <div class="two" style="gap:50px">
+    <div>
+      <span class="kick">Overview</span>
+      <h2 style="border:0;margin-bottom:.5em;padding:0;font-style:italic;font-weight:600">Nearly 200,000 neighbors, and a narrowing path</h2>
+      <p>Nearly 200,000 Afghan immigrants call the United States home. However, Afghan families continue to face high poverty and language barriers, and the legal pathways that brought them here have narrowed sharply. Conditions in Afghanistan make return unsafe for many.</p>
+      <p><b>Your community group can help them build a stable future.</b> You do not need to read every page. Start with the three steps below.</p>
+    </div>
+    <div class="panel">
+      <div class="stat"><div class="big">195,000</div><div class="lbl">Afghan immigrants in the U.S. (2022)</div><p>Up from about 54,000 in 2010. About 76,000 were evacuated through Operation Allies Welcome after the fall of Kabul in 2021.</p></div>
+      <div class="stat"><div class="big">39%</div><div class="lbl">Lived in poverty (2022)</div><p>Compared with 14% of all immigrants.</p></div>
+      <div class="stat"><div class="big">17,500</div><div class="lbl">U.S. refugee ceiling, fiscal year 2026</div><p>The lowest in the program's history. Only 5 Afghan refugees were admitted out of 16,292 total.</p></div>
+    </div>
+  </div>
+
+  <div class="figs" style="margin:10px 0 34px"><figure class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Afghanistan_Evacuees_at_Naval_Air_Station_Sigonella_(6800988).jpg?width=800" alt="Afghan evacuees at Naval Air Station Sigonella, Italy, in August 2021" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Afghan evacuees at Naval Air Station Sigonella, Italy, on their way to the United States in 2021.<span class="cr">Photo: U.S. Navy, via Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Afghanistan_Evacuees_at_Naval_Air_Station_Sigonella_(6800988).jpg" target="_blank" rel="noopener">Wikimedia Commons file page</a></span></figcaption></figure><figure class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_Sailor_helps_an_Afghan_evacuee_at_Naval_Air_Station_Sigonella._(51397690113).jpg?width=800" alt="A U.S. Navy sailor helps an Afghan evacuee at Naval Air Station Sigonella" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>A sailor helps an Afghan evacuee at Naval Air Station Sigonella. Many families arrived with only what they could carry.<span class="cr">Photo: U.S. Navy, via Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:A_Sailor_helps_an_Afghan_evacuee_at_Naval_Air_Station_Sigonella._(51397690113).jpg" target="_blank" rel="noopener">Wikimedia Commons file page</a></span></figcaption></figure></div>
+
+  <div class="sec">
+    <span class="kick">Start here</span>
+    <h2>Which Page Should I Open First?</h2>
+    <div class="cards3">
+      <div class="tc"><div class="n">I</div><h4>Learn the story</h4><p>Open <b>Background</b> to understand why Afghans flee, where they go, and why so many are still waiting in the U.S.</p></div>
+      <div class="tc"><div class="n">II</div><h4>Understand status</h4><p>Open <b>Legal Framework</b>. A family's immigration status determines their rights, deadlines, and benefits.</p></div>
+      <div class="tc"><div class="n">III</div><h4>Take action</h4><p>Open <b>Finding Legal Help</b> first. Then choose basic needs, health, work and school, or language support.</p></div>
+    </div>
+    <div class="call blue"><span class="kick">Short on time?</span><p><b>New volunteer:</b> Background, then Language, then the trauma-informed tips on the Health page. <b>Planning a family's first weeks:</b> Basic Needs, which has a 30/60/90-day checklist. <b>Worried about a case:</b> Finding Legal Help, then Legal Framework.</p></div>
+  </div>
+
+  <div class="sec">
+    <span class="kick">Quick facts</span>
+    <h2>The Numbers</h2>
+    <div class="sw" id="sw">
+      <div class="tb" role="tablist">
+        <button class="on" data-p="p1">In the United States</button>
+        <button data-p="p2">Legal pathways</button>
+        <button data-p="p3">In Afghanistan</button>
+      </div>
+      <div class="pane on" id="p1">
+        <div class="row"><div class="big">195,000</div><p>Afghan immigrants lived in the U.S. in 2022, up from about 54,000 in 2010.</p></div>
+        <div class="row"><div class="big">76,000</div><p>Afghans were evacuated to the U.S. through Operation Allies Welcome after the fall of Kabul in 2021.</p></div>
+        <div class="row"><div class="big">$48,000</div><p>Median household income for Afghan immigrants in 2022, compared with $75,000 for all U.S. households.</p></div>
+        <div class="row"><div class="big">Poverty</div><div><p>39% of Afghan immigrants lived in poverty in 2022, compared with 14% of all immigrants.</p>
+          <div class="bars" data-bars><div class="bar"><span>Afghan</span><i><b class="c3" style="width:39%"></b></i><span>39%</span></div><div class="bar"><span>All immigrants</span><i><b class="c1" style="width:14%"></b></i><span>14%</span></div></div></div></div>
+        <div class="row"><div class="big">English</div><div><p>56% of Afghan immigrants speak English less than “very well,” compared with 46% of all immigrants.</p>
+          <div class="bars" data-bars><div class="bar"><span>Afghan</span><i><b class="c3" style="width:56%"></b></i><span>56%</span></div><div class="bar"><span>All immigrants</span><i><b class="c1" style="width:46%"></b></i><span>46%</span></div></div></div></div>
+      </div>
+      <div class="pane" id="p2">
+        <div class="row"><div class="big">5</div><p>Afghan refugees were admitted to the U.S. in fiscal year 2026, out of 16,292 refugees total.</p></div>
+        <div class="row"><div class="big">17,500</div><p>The U.S. refugee ceiling for fiscal year 2026, the lowest in the program's history.</p></div>
+        <div class="row"><div class="big">~160,000</div><p>Special Immigrant Visas issued to Afghans who helped the U.S., and their families, since 2009.</p></div>
+        <div class="row"><div class="big">~23,400</div><p>Approved Afghan SIV applicants still waiting for visas as of January 2026. None had been issued to Afghan passport holders in 2026.</p></div>
+        <div class="row"><div class="big">1.4 million</div><p>Lawfully present immigrants, including refugees and asylees without green cards, expected to lose health coverage under the 2025 budget law by 2034.</p></div>
+      </div>
+      <div class="pane" id="p3">
+        <div class="row"><div class="big">21.9 million</div><p>People in Afghanistan, about 45% of the population, need humanitarian aid in 2026.</p></div>
+        <div class="row"><div class="big">2.4 million</div><p>Afghan girls are barred from secondary school.</p></div>
+        <div class="row"><div class="big">5.4 million</div><p>Afghans have returned or been forced back from Iran and Pakistan since October 2023, including 2.9 million in 2025.</p></div>
+      </div>
+    </div>
+    <details class="src"><summary>Where these numbers come from</summary>
+      <ul><li>Migration Policy Institute and U.S. Census Bureau profiles of Afghan immigrants (2010 and 2022)</li><li>DHS Office of Inspector General and Congressional Research Service reporting on Operation Allies Welcome</li><li>Presidential Determination on refugee admissions, fiscal year 2026; State Department data</li><li>State Department and #AfghanEvac reporting on Special Immigrant Visas</li><li>KFF analysis of the 2025 budget law (H.R. 1)</li><li>UN OCHA, UNICEF and UNHCR data on Afghanistan</li></ul></details>
+  </div>
+
+  <div class="sec">
+    <span class="kick">Map of the toolkit</span>
+    <h2>How to Navigate This Site</h2>
+    <p><a href="#background" data-go="background">Background</a> explains why Afghans flee, where they go, and what happened after the 2021 evacuation. <a href="#legal" data-go="legal">Legal Framework</a> defines the key terms and shows where each pathway to protection stands. <a href="#legalhelp" data-go="legalhelp">Finding Legal Help</a> covers deadlines, fees, fraud, and legal providers. <a href="#needs" data-go="needs">Basic Needs</a> covers food, cash, housing, and a first-90-days checklist. <a href="#health" data-go="health">Health &amp; Trauma Care</a> covers insurance changes and trauma-informed practice. <a href="#work" data-go="work">Work &amp; School</a> covers work permits, credentials, and education. <a href="#language" data-go="language">Language</a> covers Dari, Pashto, and working with interpreters.</p>
+  </div>
+</div></div>
+
+<!-- BACKGROUND -->
+<div class="page" id="page-background"><div class="wrap">
+  <span class="kick">Page 1 · Historical context</span>
+  <h2>Background</h2>
+  <p>Afghanistan has faced more than 40 years of war and crisis. Since the Taliban returned to power in 2021, millions of Afghans have fled, or have been unable to go home, because of danger, discrimination, and hunger.</p>
+
+  <figure class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kabul_mountains.jpg?width=900" alt="Brown mountains ringing the outskirts of Kabul, Afghanistan" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Mountains that surround Kabul, the capital. Most of the Afghan families in this toolkit trace their roots to places like this.<span class="cr">Photo: James Dennes (Flickr), shared via Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Kabul_mountains.jpg" target="_blank" rel="noopener">Wikimedia Commons file page</a></span></figcaption></figure>
+  <div class="sec" style="margin-top:36px">
+    <span class="kick">1A · Why Afghans flee</span>
+    <h3 style="margin-top:0">Who are the Taliban?</h3>
+    <p>The Taliban are a strict religious and military movement that began in the mid-1990s, during a civil war that followed the Soviet Union's withdrawal. They promised order, took Kabul in 1996, and ruled most of the country until 2001. Their government banned girls from school and women from work, outlawed music and television, and punished minor offenses harshly. Only three countries recognized it.</p>
+    <p>The Taliban also sheltered al-Qaeda, the group behind the September 11, 2001 attacks. When they refused to hand over Osama bin Laden, the U.S. and its allies invaded and drove the Taliban from power by December 2001.</p>
+    <details class="src"><summary>Sources</summary><ul><li>Britannica, “Taliban”</li><li>NPR, “A Look at Afghanistan's 40 Years of Crisis”</li></ul></details>
+
+    <h3>How did the Taliban return?</h3>
+    <p>For 20 years, a U.S.-backed Afghan government ran the country while the Taliban fought it as an insurgency. Millions of Afghans worked for that government or alongside Western countries as soldiers, police, interpreters, teachers, judges, journalists, and women's rights advocates.</p>
+    <p>In 2020, the U.S. and the Taliban signed the Doha Agreement, and the U.S. agreed to withdraw its troops. As the troops left in 2021, the Taliban swept across the country and took Kabul on August 15, 2021. The government collapsed. Almost overnight, everyone tied to it was living under the group they had worked against.</p>
+    <details class="src"><summary>Sources</summary><ul><li>Britannica, “Taliban: Quick Facts”</li><li>Stanford/Mapping Militants, “Taliban”</li><li>PolSci Institute, “Afghanistan's Recent History”</li></ul></details>
+
+    <h3>Who is in danger, and why?</h3>
+    <details class="who" open><summary>People linked to the former government</summary><div class="b"><p>The Taliban promised a “general amnesty” for those linked to the former government, but the UN has documented at least 800 abuses against former officials and soldiers by mid-2023, including 218 killings. The killings continue: the UN recorded five more killings and 23 arbitrary arrests in early 2026 alone. Some victims were attacked soon after being deported home.</p></div></details>
+    <details class="who"><summary>Women and girls</summary><div class="b">
+      <p>Girls are banned from school after sixth grade. For those who want to keep learning, religious schools called madrasas are often the only option, and even these are now at risk. Madrasas that teach more than religion can be shut down, and the Taliban reportedly plan to gradually limit girls' access to them.</p>
+      <p>Women are banned from universities, medical training, most jobs, and many public places, and they often cannot travel or see a doctor without a male relative. Those still allowed to work must stay separate from men. In some provinces, women must carry an official card naming an approved male guardian (<i>mahram</i>), or they may be turned away from work.</p>
+      <p>In August 2024, the Taliban published a “vice and virtue” law that turned many of these rules into formal law. When women and girls leave home, they must wear a “Sharia hijab” that covers the entire face except the eyes, and their clothing cannot be “thin,” “short,” or “tight.” The rules reach young girls too: those in grades four to six have had to cover their faces on the way to and from school. The law also treats women's voices as something to be hidden, so women may not sing or read aloud in public.</p>
+      <p>Taliban enforcers patrol markets and public transport, punishing violations with public humiliation, fines, and sometimes physical violence. Women have been arrested and detained for wearing a “bad” or “incorrect” hijab. Even so, many Afghan women have resisted, sometimes protesting in the streets despite the risk of arrest.</p>
+      <p>Women who face abuse have few places to turn. The Taliban have closed shelters for survivors of violence, and women who seek help in Taliban courts often meet a hostile environment. These conditions are linked to child marriage, forced marriage, and a growing mental health crisis, including rising suicides.</p>
+      <p>The UN says the Taliban's treatment of women and girls may amount to crimes against humanity. In 2025, the International Criminal Court announced arrest warrants over the persecution of Afghan women, a step the UN's expert welcomed.</p></div></details>
+    <details class="who"><summary>Critics and journalists</summary><div class="b"><p>A January 2026 decree made criticizing the authorities a crime. Media outlets have been shut down, and public floggings are common.</p></div></details>
+    <details class="who"><summary>Religious and ethnic minorities</summary><div class="b">
+      <p>The Taliban follow a strict interpretation of Sunni Islam, and people of other faiths face discrimination. One Taliban decree labels beliefs outside Sunni Islam “heretical,” and officials have used dehumanizing language: one minister reportedly compared non-Muslims to “four-legged animals.” In August 2025, the Taliban announced the arrest of six students for spreading “atheist ideology.”</p>
+      <p>The Hazara, an ethnic minority who are mostly Shia Muslims, face danger on both counts. Attacks by the Islamic State's Afghan branch (ISKP) have mainly targeted Hazaras, and the UN says these attacks “bear all the hallmarks of international crimes.” Hazaras, Uzbeks, and Turkmen also report that others are laying claim to their land. When those claims succeed, families can lose their homes and livelihoods, and some are forcibly evicted.</p></div></details>
+    <details class="who"><summary>LGBTQ+ people</summary><div class="b"><p>Under Taliban rule, same-sex relationships are a crime, and LGBTQ+ people can be publicly punished for them. These punishments usually mean public flogging, often dozens of lashes, along with prison time. Flogging has risen sharply. Between January 1 and August 31, 2025, at least 681 people were flogged, more than twice as many as in the same period the year before. The UN says these punishments amount to torture, which international law prohibits. The Taliban use these punishments to control society and enforce their strict beliefs. Even so, LGBTQ+ Afghans are among the activists pushing for gender apartheid to be recognized as a crime against international law.</p></div></details>
+    <details class="src"><summary>Sources</summary><ul><li>UNAMA human rights updates</li><li>Afghanistan International, UNAMA July–Sept. 2026</li><li>Amu TV, UNAMA Oct.–Dec. 2025</li><li>8am Media, UNAMA Jan.–Mar. 2026</li><li>UN Special Rapporteur, A/80/432</li><li>UN Women, Gender Alert (Aug. 2025)</li></ul></details>
+
+    <h3>Why did Afghanistan's economy collapse?</h3>
+    <p>Before 2021, foreign aid paid for about 75% of Afghanistan's government budget, including the salaries of teachers and doctors. After the takeover, most aid stopped and about $9 billion in national reserves held abroad was frozen. The economy shrank by about a third within months. By late 2021, 70% of households could not afford basic needs. Aid cuts since 2025 have closed hundreds of health clinics. Drought, earthquakes, and floods have made things worse.</p>
+    <div class="call red"><span class="kick">Humanitarian need in 2026</span><p>21.9 million people, about 45% of Afghanistan, need humanitarian aid in 2026. About 17.4 million faced crisis-level hunger or worse this past winter.</p></div>
+    <details class="src"><summary>Sources</summary><ul><li>World Bank, Afghanistan Overview</li><li>World Bank, Development Update</li><li>International Crisis Group, “After the Aid Axe”</li><li>UN OCHA, Humanitarian Needs and Response Plan 2026</li></ul></details>
+
+    <h3>Why isn't going back safe?</h3>
+    <p>About 5 million Afghans, roughly 10% of the population, have returned in the past two years, most of them forced out of Iran and Pakistan. They return to a country without enough jobs, housing, or services. The UN warns that returnees tied to the former government face arrest, torture, or killing.</p>
+    <div class="call"><span class="kick">Why this matters for asylum</span><p>An Afghan you're helping may be fleeing persecution, poverty, or both. For asylum, what matters most is whether the person was targeted because of who they are or what they did.</p></div>
+    <details class="src"><summary>Sources</summary><ul><li>UN OCHA, Afghanistan</li><li>Khaama Press, UNAMA on returnees</li></ul></details>
+  </div>
+
+  <div class="sec">
+    <span class="kick">1B · Where Afghans go</span>
+    <h2>Routes Out of Afghanistan</h2>
+    <figure class="rmap">
+      <div class="rm-stage">
+        <img alt="World map with gold arrows from Afghanistan to Pakistan, Iran, Türkiye and Europe, and a long line from Afghanistan to northern South America with an arrow continuing north to the U.S.–Mexico border." src="data:image/png;base64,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">
+        <svg class="rm-svg" viewBox="0 0 1456 819" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#f0c93a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><g stroke="#f0c93a" stroke-width="3.2" stroke-linecap="round" fill="none"><line x1="923.1" y1="346.9" x2="901.2" y2="351.4" marker-end="url(#ah)"/><line x1="931.5" y1="352.3" x2="933.7" y2="361.6" marker-end="url(#ah)"/><path d="M923.8 342.0 Q870.0 312.0 836.0 316.6" marker-end="url(#ah)"/><path d="M924.2 341.5 Q800.0 255.0 737.5 271.6" marker-end="url(#ah)"/><path d="M925.2 340.3 Q680.0 70.0 420.2 451.0" marker-end="url(#ah)"/><line x1="405.8" y1="460.0" x2="322.5" y2="371.9" marker-end="url(#ah)"/></g></svg>
+        <span class="origin" style="left:63.87%;top:42.18%"></span><span class="origin-l" style="left:64.97%;top:40.23%">Afghanistan</span>
+        <span class="mk" style="left:60.75%;top:43.33%">1</span><span class="mk" style="left:64.39%;top:46.17%">2</span><span class="mk" style="left:56.26%;top:38.94%">3</span><span class="mk" style="left:49.53%;top:33.70%">4</span><span class="mk" style="left:28.20%;top:56.78%">5</span><span class="mk" style="left:21.34%;top:43.91%">6</span>
+      </div>
+      <ol class="rm-key">
+        <li><b>Iran</b> 1.6 million Afghan refugees live here, the most of any country.</li>
+        <li><b>Pakistan</b> 1.3 million Afghan refugees, and mass removals since 2023.</li>
+        <li><b>Türkiye</b> A dangerous crossing through eastern mountains; 44,157 Afghans apprehended in 2025.</li>
+        <li><b>Europe</b> About 117,000 asylum claims filed in 2025, more than any other nationality.</li>
+        <li><b>Latin America</b> By air to Brazil on humanitarian visas, then north through at least 11 countries and the Darién Gap.</li>
+        <li><b>U.S.–Mexico border</b> Many wait months in Mexico for a chance to ask for asylum.</li>
+      </ol>
+      <figcaption>Arrows show the general direction of each route, not exact paths. Details for each route are below.</figcaption>
+    </figure>
+    <figure class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trucks_crossing_into_Kyber_Pakhtunkhwa_at_Torkham.jpg?width=1000" alt="Trucks and traffic at the Torkham Gate border crossing between Afghanistan and Pakistan" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Torkham Gate, the main crossing between Afghanistan and Pakistan. Pakistan is one of the two countries that host most Afghan refugees.<span class="cr">Photo: U.S. military release, via Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Trucks_crossing_into_Kyber_Pakhtunkhwa_at_Torkham.jpg" target="_blank" rel="noopener">Wikimedia Commons file page</a></span></figcaption></figure>
+    <h3 style="margin-top:0">Iran and Pakistan: why most Afghans stay nearby</h3>
+    <p>Most people who flee a country go to its neighbors first. The border is close, travel is cheaper, and they may share a language or have family there. For Afghans, that means Iran and Pakistan, which have hosted Afghan refugees since the Soviet war in the 1980s.</p>
+    <p>At the end of 2025, about 3.7 million Afghans worldwide were refugees or otherwise in need of protection. Four in five lived in Iran (1.6 million) or Pakistan (1.3 million). Many more lived there without papers.</p>
+    <div class="sw refugee">
+      <span class="kick">3.7 million Afghan refugees worldwide</span>
+      <div class="rs-head"><span class="big">80%</span><span>live in just two countries, Iran and Pakistan, both of which are now pushing them out.</span></div>
+      <div class="stack" role="img" aria-label="Stacked bar of 3.7 million Afghan refugees: Iran 1.6 million, Pakistan 1.3 million, all other countries about 0.8 million.">
+        <div class="seg s1" style="width:43.2%"><b>Iran</b><span>1.6 M</span></div>
+        <div class="seg s2" style="width:35.1%"><b>Pakistan</b><span>1.3 M</span></div>
+        <div class="seg s3" style="width:21.7%"><b>All other</b><span>~0.8 M</span></div>
+      </div>
+      <div class="brace" style="width:78.3%"><span>Iran + Pakistan: about 2.9 million, four in five</span></div>
+      <p class="rs-note">Each segment shows its share of the 3.7 million total. “All other” is the remainder. Many more Afghans live in Iran and Pakistan without papers and are not counted here.</p></div>
+    <p style="margin-top:22px">Both countries are now pushing Afghans out. Pakistan began mass removals in 2023. About 2.9 million Afghans returned in 2025, mostly against their will, and more than 701,000 were deported in 2026 as of late November, most of them from Iran. This is why many Afghans who once felt safe nearby are now trying to go farther.</p>
+    <details class="src"><summary>Sources</summary><ul><li>UNHCR, Global Trends 2025</li><li>UNHCR Data Portal, Afghanistan</li><li>UNHCR Pakistan</li><li>Amnesty International, forced returns (Dec. 2025)</li></ul></details>
+
+    <h3>Where they go next</h3>
+    <div class="phase s-gold"><div class="top"><span class="kick">Route · East to West</span><h4>Türkiye</h4></div>
+      <p>Afghans heading toward Europe usually cross Iran and then the mountains into eastern Türkiye, paying smugglers along the way. The trip is dangerous. Travelers report beatings, kidnapping, and deaths from cold. Türkiye has built border walls and pushes people back into Iran. In 2025, it apprehended 44,157 Afghans, more than any other nationality, and in the first five months of 2026, it deported more than 13,000. Many Afghans who reach Türkiye end up stuck there, without refugee status and at risk of deportation.</p>
+      <details class="src"><summary>Sources</summary><ul><li>AIDA, Türkiye report (July 2026)</li><li>BBC, Iran–Türkiye route</li><li>Mixed Migration Centre, migrant stories</li><li>Khaama Press, UN deportation figure</li></ul></details></div>
+    <div class="phase s-blue"><div class="top"><span class="kick">Route · Asylum in Europe</span><h4>Europe</h4></div>
+      <p>Germany has Europe's largest Afghan community, with about 442,000 Afghan citizens at the end of 2024. In 2025, Afghans filed about 117,000 asylum claims in the EU and partner countries, more than any other nationality. About 41% were repeat claims, mostly from Afghan women already in Europe, after a 2024 European court ruling recognized their risk. European asylum offices approve most Afghan claims (73% in early 2026), but some countries, including Germany, have resumed deporting Afghans with criminal records.</p>
+      <details class="src"><summary>Sources</summary><ul><li>EUAA, 2025 asylum trends</li><li>EUAA, Mid-Year Review 2026</li><li>German Expert Council on Integration and Migration (SVR), Diaspora and More</li></ul></details></div>
+    <div class="phase s-red"><div class="top"><span class="kick">Route · Through Latin America</span><h4>North America</h4></div>
+      <p>Some Afghans try to reach the United States or Canada by a long and dangerous route through Latin America. With few other ways out, many applied for humanitarian visas to Brazil, one of the few countries that offered them after the Taliban takeover. Brazil had granted about 9,000 of these visas by mid-2023. But many Afghans who arrived found little help. Some families slept on the floor of São Paulo's airport for weeks while they waited for shelter.</p>
+      <p>Many then moved north, crossing at least 11 countries by bus, car, boat, and on foot. The hardest part is the Darién Gap, a roadless jungle between Colombia and Panama that can only be crossed on foot. Panama reported that more than 3,000 Afghans had crossed it by May 2023. Along the way, Afghan migrants have been robbed and assaulted. In Mexico, some have been kidnapped by criminal groups that demanded ransom. Those who reach the U.S. border may then wait months in Mexico for a chance to reach asylum.</p>
+      <details class="src"><summary>Sources</summary><ul><li>The New Humanitarian, “Why Afghan refugees in Brazil are making dangerous US journey” (Feb. 2, 2023)</li><li>Reuters, “Nobody wants to come this way” (2023)</li><li>Reuters via The Star, “Hundreds of Afghans risk 11-country trek to seek haven in the United States” (Feb. 1, 2023)</li><li>The World (PRX), “Afghan families traverse most of Latin America to seek asylum at the US border” (May 16, 2023)</li><li>BBC News, “The Afghan refugees stuck in limbo at the U.S.–Mexico border” (Dec. 2023)</li></ul></details></div>
+  </div>
+
+  <div class="sec">
+    <span class="kick">1C · Afghans in the United States</span>
+    <h2>Welcomed, Then Left in Limbo</h2>
+    <div class="phase s-green"><div class="top"><span class="kick">2021</span><h4>The evacuation</h4></div>
+      <p>As Kabul fell, the U.S. ran a massive airlift. Under Operation Allies Welcome, about 85,000 Afghans were brought into the U.S., many of them people who had worked with American forces and their families. They were housed temporarily on military bases and then resettled in communities across the country.</p>
+      <figure class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/C-17_carrying_passengers_out_of_Afghanistan.jpg?width=900" alt="Hundreds of evacuees seated on the floor inside a U.S. Air Force C-17 cargo aircraft leaving Kabul" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>A U.S. Air Force C-17 carrying evacuees out of Kabul in August 2021, during the airlift that brought families to the U.S.<span class="cr">Photo: U.S. Air Force (Air Mobility Command), via Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:C-17_carrying_passengers_out_of_Afghanistan.jpg" target="_blank" rel="noopener">Wikimedia Commons file page</a></span></figcaption></figure></div>
+    <div class="phase s-umber"><div class="top"><span class="kick">Ongoing</span><h4>Why are so many still in limbo?</h4></div>
+      <p>Most evacuees arrived on humanitarian parole, a temporary permission to be in the U.S. Parole is not a formal legal status and does not lead to a green card on its own. Evacuees had to apply separately for asylum, a Special Immigrant Visa, or another status. Many of these applications are now frozen by the pauses described on the <a href="#legal" data-go="legal/pathways">Legal Framework page</a>.</p></div>
+    <div class="phase s-blue"><div class="top"><span class="kick">After 2021</span><h4>Later arrivals</h4></div>
+      <p>Other Afghans arrived later, after making the long overland journey through Latin America described above and asking for protection at the U.S. southern border.</p></div>
+    <div class="call green"><span class="kick">Remember</span><p>Many Afghans in your community arrived legally and were welcomed by the U.S. government, but still have no permanent status today.</p></div>
+    <details class="src"><summary>Sources</summary><ul><li>DHS Office of Inspector General, OIG-23-40</li><li>Congressional Research Service, R46950</li><li>USCRI, After Our Allies Were Welcomed</li></ul></details>
+  </div>
+
+  <div class="pager"><button data-go="home">← Home</button><button data-go="legal">Legal Framework →</button></div>
+</div></div>
+
+<!-- LEGAL -->
+<div class="page" id="page-legal"><div class="wrap">
+  <span class="kick">Page 2 · Status, rights, and pathways</span>
+  <h2>Legal Framework</h2>
+  <p>Which protection a person holds tells you how secure their situation is. This page defines the key terms and shows where each pathway stands today. It is general information, not legal advice.</p>
+
+  <div class="sec" style="margin-top:36px">
+    <span class="kick">2A · Key terms</span>
+    <h3 style="margin-top:0">Status vs. temporary permission</h3>
+    <div class="two" style="gap:22px">
+      <div class="call green" style="margin:0"><span class="kick">Lasting status</span><p>Can lead to a green card and citizenship.<br><b style="font-style:normal">Refugee · Asylee · SIV holder</b></p></div>
+      <div class="call" style="margin:0"><span class="kick">Temporary permission</span><p>Must be renewed and can be ended.<br><b style="font-style:normal">Parole · TPS · DED</b></p></div>
+    </div>
+    <h3>Glossary</h3>
+    <input class="find" id="gsearch" type="search" placeholder="Search terms: parole, TPS, asylee…" aria-label="Search glossary">
+    <div id="gloss">
+      <div class="gl"><h4>Refugee</h4><p>A person outside their home country who fears persecution because of their race, religion, nationality, political opinion, or membership in a particular social group. A refugee applies and is approved for protection while still outside the United States, and then is resettled here.</p></div>
+      <div class="gl"><h4>Asylee</h4><p>A person who meets the definition of a refugee, meaning they fear persecution because of their race, religion, nationality, political opinion, or membership in a particular social group. The difference is where they apply. An asylee asks for protection after arriving in the United States or at the border. The application is Form I-589.</p></div>
+      <div class="gl"><h4>Persecution</h4><p>Serious harm, such as killing, torture, or imprisonment, that a person suffers or fears because of their race, religion, nationality, political opinion, or membership in a particular social group. U.S. law bars sending a person to a country where their life or freedom would be threatened for one of these five reasons.</p></div>
+      <div class="gl"><h4>Parole</h4><p>Temporary permission from the U.S. government to enter or stay in the U.S., usually for urgent humanitarian reasons. Parole is not a formal legal status. It ends on a set date and does not by itself lead to a green card.</p></div>
+      <div class="gl"><h4>Special Immigrant Visa (SIV)</h4><p>A visa that leads to a green card for Afghans who worked on or behalf of the U.S. government in Afghanistan, such as interpreters, and for their spouses and children.</p></div>
+      <div class="gl"><h4>Temporary Protected Status (TPS)</h4><p>Temporary protection for people from a country that the Secretary of Homeland Security has designated because of armed conflict, natural disaster, or other extraordinary conditions that make return unsafe. A country can be designated for 6 to 18 months at a time, and the designation can be extended if conditions continue. People with TPS are protected from removal, can get work authorization, and cannot be detained because of their immigrant status. TPS does not provide a path to a green card or citizenship. Even so, a person with TPS may still apply for another immigration status if they qualify.</p></div>
+      <div class="gl"><h4>Deferred Enforced Departure (DED)</h4><p>A temporary, discretionary pause on removal for people from certain countries. Unlike TPS, DED is set by the President under the President's power to conduct foreign relations, not by a statute. Presidents grant DED by executive order or presidential memorandum. People covered by DED do not register with USCIS unless they apply for work authorization. DED protection applies when a covered person is identified for removal.</p></div>
+      <div class="gl"><h4>USCIS</h4><p>U.S. Citizenship and Immigration Services: the federal agency, part of the Department of Homeland Security, that decides immigration applications. These include asylum applications, green card applications, work permits, and TPS registrations.</p></div>
+      <div class="gl"><h4>Green card (lawful permanent residence)</h4><p>Permission to live and work in the United States permanently. A green card holder can usually apply for U.S. citizenship after meeting time and other requirements.</p></div>
+    </div>
+    <p id="gnone" style="display:none;color:var(--muted)">No matching terms.</p>
+    <details class="src"><summary>Sources</summary><ul><li>USCIS, Information for Afghan Nationals</li><li>CRS, RS20844</li></ul></details>
+  </div>
+
+  <div class="sec" id="lg-pathways">
+    <span class="kick">2B · Pathways to protection</span>
+    <h2>Where Each Pathway Stands</h2>
+    <div class="call solid"><span class="kick">Nearly every path is paused, closed, or ended</span>
+      <p>Since December 2, 2025, USCIS has paused decisions on all pending asylum applications from every country, and on all other applications from people from 19 “high-risk” countries, including Afghanistan. A January 1, 2026 memo widened the pause and ordered a re-review of some approvals for people who entered on or after January 20, 2021. The pause lasts until the USCIS Director lifts it. Pending cases can't move forward, even though they still exist.</p>
+      <p><b>People with pending cases should</b> keep copies of all documents, never miss a deadline, update their address with USCIS, and check in regularly with a lawyer. Court rulings have changed some of these holds; see <a href="#legalhelp" data-go="legalhelp">Finding Legal Help</a>.</p></div>
+
+    
+    <div class="tlwrap" role="group" aria-label="Timeline, 2021 to 2026">
+      <span class="kick" style="color:var(--gold)">Timeline · 2021–2026</span>
+      <h3 class="tlh">Five years from evacuation to exclusion</h3>
+      <p class="tls">What happened to Afghans who came to the U.S. after Kabul fell, 2021–2026</p>
+      <ol class="tl"><li class="up"><div class="tx"><b>2021</b><span>Kabul falls. About 85,000 Afghans are evacuated to the U.S., most on parole.</span></div></li><li class="dn"><div class="tx"><b>2022</b><span>A new law gives Afghan parolees faster asylum processing and access to refugee benefits.</span></div></li><li class="up"><div class="tx"><b>Jan 2025</b><span>The refugee program is suspended.</span></div></li><li class="dn"><div class="tx"><b>Jul 2025</b><span>TPS for Afghanistan ends.</span></div></li><li class="up"><div class="tx"><b>Dec 2, 2025</b><span>USCIS pauses asylum decisions nationwide and all applications from Afghans.</span></div></li><li class="dn"><div class="tx"><b>Dec 31, 2025</b><span>The deadline for new Afghan SIV applications passes.</span></div></li><li class="up"><div class="tx"><b>Jan 1, 2026</b><span>A new travel ban suspends SIV visa issuance, and the USCIS pause widens.</span></div></li><li class="dn"><div class="tx"><b>Mar 2026</b><span>An appeals court lets the refugee suspension stand.</span></div></li><li class="up"><div class="tx"><b>May 2026</b><span>The refugee ceiling is raised for Afrikaners. USCIS treats parole as a negative factor in green-card cases.</span></div></li></ol>
+    </div>
+
+    <div class="tw"><table class="rec">
+      <thead><tr><th>Pathway</th><th>For whom</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Refugees</td><td>Afghans outside the U.S. who fear persecution</td><td><span class="pill a">Suspended</span></td></tr>
+        <tr><td>Asylees</td><td>Afghans already in the U.S. who fear return</td><td><span class="pill b">On hold</span></td></tr>
+        <tr><td>SIV holders</td><td>Afghans who worked for the U.S. government, and families</td><td><span class="pill d">Closed to new applicants</span></td></tr>
+        <tr><td>Parolees</td><td>Most 2021 evacuees and some later arrivals</td><td><span class="pill b">On hold</span></td></tr>
+        <tr><td>TPS</td><td>Afghans in the U.S. on certain dates</td><td><span class="pill c">Expired</span></td></tr>
+        <tr><td>DED</td><td>Nationals the President designates</td><td><span class="pill c">Not available</span></td></tr>
+      </tbody></table></div>
+
+    <h3>The details, pathway by pathway</h3>
+    <div class="phase s-red"><div class="top"><span class="kick">Suspended</span><h4>Refugees</h4></div>
+      <p><b class="q">Who is it for?</b>Afghans outside the U.S., often in Pakistan or other countries, who fear persecution because of race, religion, nationality, political opinion, or membership in a particular social group.</p>
+      <p><b class="q">How does it work?</b>Refugees are referred to the U.S. Refugee Admissions Program, screened and interviewed abroad, and then resettled with help from a resettlement agency. After a year they can apply for a green card.</p>
+      <p><b class="q">Where does it stand now?</b>The program has been suspended since January 2025. The 9th Circuit allowed the suspension to stand in March 2026. Each year, the President sets a cap on the number of refugees the United States will accept. For fiscal year 2026 (October 2025 through September 2026), the cap started at 7,500 people. In May 2026, the President raised it to 17,500, and all of the added spots were set aside for Afrikaners, a white minority group from South Africa. Between the start of the fiscal year and June 30, 2026, the United States admitted 7,730 refugees. All but three were from South Africa, and those three were from Afghanistan.</p></div>
+    <div class="phase s-umber"><div class="top"><span class="kick">On hold</span><h4>Asylees</h4></div>
+      <p><b class="q">Who is it for?</b>Afghans already in the U.S. who fear persecution because of their race, religion, nationality, political opinion, or membership in a particular social group if they return.</p>
+      <p><b class="q">How does it work?</b>Asylees must file Form I-589 within a year of their arrival in the United States and must show they fear harm for one of the five protected reasons listed above. Evacuees from 2021 got faster processing under a 2022 law. A person granted asylum can later apply for a green card and bring a spouse and children.</p>
+      <p><b class="q">Where does it stand now?</b>All pending asylum decisions are paused under the USCIS memos. People should still keep filing on time (within a year of their arrival in the U.S.) and keep their records current.</p></div>
+    <div class="phase s-blue"><div class="top"><span class="kick">Closed to new applicants · issuance suspended</span><h4>Special Immigrant Visa (SIV) holders</h4></div>
+      <p><b class="q">Who is it for?</b>Afghans who worked on or behalf of the U.S. government, such as interpreters, and their families.</p>
+      <p><b class="q">How does it work?</b>The applicant gets Chief of Mission approval from the State Department, then a visa abroad or a green card in the U.S. SIV holders get the same resettlement benefits as refugees.</p>
+      <p><b class="q">Where does it stand now?</b>The deadline for new applications passed on December 31, 2025. Pending cases continue, and a February 2026 court order requires processing to keep going. But visa issuance has been suspended since January 1, 2026 under the travel ban (Proclamation 10998). People who already hold SIVs keep their status.</p></div>
+    <div class="phase s-umber"><div class="top"><span class="kick">On hold</span><h4>Parolees</h4></div>
+      <p><b class="q">Who is it for?</b>Most Afghans evacuated in 2021, and some who arrived later.</p>
+      <p><b class="q">How does it work?</b>Parole allows a temporary stay and a work permit. To stay long-term, a parolee needs another status, such as asylum or an SIV. Parole has to be renewed (“re-parole”) before it expires.</p>
+      <p><b class="q">Where does it stand now?</b>Applications are paused. A May 2026 USCIS memo treats parole as a negative factor in green-card cases. Parolees should track their expiration dates closely and get legal help.</p></div>
+    <div class="phase s-gray"><div class="top"><span class="kick">Expired</span><h4>Temporary Protected Status (TPS)</h4></div>
+      <p><b class="q">Who is it for?</b>Afghans who were in the U.S. on certain dates.</p>
+      <p><b class="q">How does it work?</b>TPS gave protection from deportation and a work permit while Afghanistan was considered unsafe.</p>
+      <p><b class="q">Where does it stand now?</b>DHS terminated TPS for Afghanistan effective July 14, 2025. After a court stay, benefits ended on July 22, 2025. A bill to restore it, the Afghanistan TPS Act of 2026 (S. 5308), has been introduced but not passed. Former TPS holders need to find another option.</p></div>
+    <div class="phase s-gray"><div class="top"><span class="kick">Not available</span><h4>Deferred Enforced Departure (DED)</h4></div>
+      <p><b class="q">Who is it for?</b>People from countries the President chooses to designate.</p>
+      <p><b class="q">How does it work?</b>The President grants it directly. It is not written into immigration law.</p>
+      <p><b class="q">Where does it stand now?</b>Afghanistan has never been designated. Recent designations covered Lebanon, Liberia, Hong Kong, and Palestinians. The Palestinian designation expired in August 2025, and DHS has announced the end of Liberia's.</p></div>
+    <details class="src"><summary>Sources</summary><ul>
+      <li>USCIS Memo PM-602-0192 (Dec. 2, 2025)</li><li>CRS, IF13277 (refugee admissions)</li><li>Presidential Determination 2026-14, 91 Fed. Reg. 31645</li><li>State Department, Afghan SIV Steps</li><li>IRAP, “What do the recent U.S. immigration changes mean for Afghans?”</li><li>USCIS, Afghan parole information</li>
+      <li><a href="https://www.uscis.gov/archive/temporary-protected-status-designated-country-afghanistan" target="_blank" rel="noopener">USCIS, Temporary Protected Status Designated Country: Afghanistan</a></li><li>S. 5308</li><li>CRS, RS20844 (DED)</li></ul></details>
+  </div>
+
+  <div class="sec">
+    <span class="kick">Benefits</span>
+    <h2>What Help Is Available</h2>
+    <p>Under the 2021 and 2022 laws, many Afghan parolees and SIV holders can get the same federal help as refugees. That includes cash and medical assistance, food assistance, job help, and case management through resettlement agencies. Eligibility depends on the person's status and when they arrived, so check with your local resettlement agency.</p>
+    <h3>Where to find help</h3>
+    <div class="dir">
+      <div><b><a href="https://refugeerights.org/" target="_blank" rel="noopener">International Refugee Assistance Project</a></b>Legal assistance and policy updates for refugees and displaced people.</div>
+      <div><b><a href="https://usahello.org/afghan-resource-center/us-immigration/" target="_blank" rel="noopener">USAHello</a></b>Free information on status and benefits for Afghans, in Dari and Pashto.</div>
+      <div><b><a href="https://acf.gov/orr" target="_blank" rel="noopener">Office of Refugee Resettlement</a></b>Federal office for resettlement benefits and services.</div>
+      <div><b><a href="https://www.uscis.gov/" target="_blank" rel="noopener">USCIS</a></b>The agency that decides immigration applications.</div>
+    </div>
+  </div>
+  <div class="pager"><button data-go="background">← Background</button><button data-go="legalhelp">Finding Legal Help →</button></div>
+</div></div>
+
+<!-- LEGAL HELP -->
+<div class="page" id="page-legalhelp"><div class="wrap">
+  <span class="kick">How your community group can help · 01</span>
+  <h2>Finding Legal Help</h2>
+  <p><b>A qualified legal representative is the most important resource for an Afghan family's future in the United States.</b></p>
+  <div class="cols-main" style="margin-top:30px">
+    <div>
+      <h3 style="margin-top:0">Why status keeps changing</h3>
+      <p>Legal status is one of the biggest challenges Afghan families face, in part because their statuses keep changing. Afghan families may hold humanitarian parole, a Special Immigrant Visa (SIV), refugee status, asylum, or a pending asylum case, and each status comes with different rights and deadlines.</p>
+      <h3>Recent policy changes</h3>
+      <p>Recent policy changes have made the legal process even less certain. After the November 2025 shooting of two National Guard soldiers near the White House, USCIS froze green cards, work permits, asylum decisions and naturalization for Afghans. A federal court struck down these four hold policies in <i>Dorcas International Institute of Rhode Island v. USCIS</i>. In August 2026, an appeals court allowed one of them, the Comprehensive Re-Review Policy, which re-examines past approvals, to resume while the appeal proceeds. The other three remain vacated and cannot be enforced. As a result of these freezes and reversals, many families' cases were delayed for months. Refugee resettlement for Afghans and visa processing for Afghan passport holders also remain paused, so families hoping to reunite with relatives still in Afghanistan face long, uncertain waits.</p>
+    </div>
+    <div class="panel">
+      <div class="stat"><div class="big">1 yr</div><div class="lbl">To file for asylum after arrival</div><p>Missing it bars asylum unless a narrow exception for changed or extraordinary circumstances applies.</p></div>
+      <div class="stat"><div class="big">$100</div><div class="lbl">Asylum filing fee</div><p>No fee waivers available.</p></div>
+      <div class="stat"><div class="big">$105</div><div class="lbl">Annual asylum fee while pending</div><p>If unpaid, the asylum seeker loses their work permit.</p></div>
+    </div>
+  </div>
+
+  <h3>Deadlines and fees</h3>
+  <p>The asylum process itself is complex, with strict deadlines and high fees. Asylum seekers generally must file their application within one year of arriving in the United States. Missing that deadline bars a person from asylum unless they qualify for a narrow exception for changed or extraordinary circumstances. Filing costs $100, and asylum seekers with pending cases must pay an annual asylum fee of $105. Fee waivers are not available. If the annual fee is not paid, the asylum seeker loses their work permit.</p>
+  <h3>The lawyer shortage, and fraud</h3>
+  <p>Finding affordable legal help is also difficult. Nonprofit legal service providers have long waitlists, and federally funded legal programs for Afghans have shrunk.</p>
+  <p>This gap leaves families vulnerable to fraud. In some countries a “notario” is someone with legal training, but in the United States a notary public is not a lawyer and cannot give legal advice. Scammers use this confusion to charge families for wrong or harmful filings.</p>
+
+  <details class="src"><summary>Sources</summary><ul><li>USAHello, <i>Immigration status and benefits for Afghans</i></li><li>BBC, <i>US suspends immigration requests for Afghans after National Guard shooting</i></li><li>AfghanEvac, <i>What the Dorcas ruling means for Afghan allies</i></li><li>USCIS, <i>Information for Afghan Nationals</i></li><li>UNHCR, <i>Restrictions on applying for asylum</i></li><li>Federal Register, <i>FY 2027 H.R. 1 fee adjustments</i></li><li>USCIS, <i>Consequences for unpaid annual asylum fees</i></li><li>Federal Trade Commission, <i>Avoid immigration scams</i></li></ul></details>
+  <div class="sec"><span class="kick">What your group can do</span><h2>Seven Ways to Help</h2>
+    <ul class="res">
+      <li><b>Build your referral list now.</b> Use the directories below to identify two or three nonprofit legal providers near you. Call each one to learn its intake process, languages and wait time.</li>
+      <li><b>Host a legal clinic day.</b> Partner with a legal aid group or law school clinic/class. Your group provides the space and interpreters.</li>
+      <li><b>Track deadlines.</b> Help families keep a simple calendar of filing dates, fee due dates, court hearings, and work-permit expiration dates.</li>
+      <li><b>Start a fee fund.</b> Immigration fees cannot be waived. A small emergency fund can keep a family from losing a work permit or missing a filing because of money.</li>
+      <li><b>Offer rides and accompaniment</b> to court hearings, fingerprint (biometrics) appointments, and interviews.</li>
+      <li><b>Teach families the warning signs of fraud.</b> Be cautious of anyone who guarantees results, demands cash only, keeps original documents, or charges for blank government forms, which are free from USCIS.</li>
+      <li><b>Share know-your-rights information in Dari and Pashto,</b> including what to do if immigration officers come to the door.</li>
+    </ul></div>
+
+  <div class="sec"><span class="kick">Directory</span><h2>Free or Low-Cost Legal Help</h2>
+    <div class="dir">
+      <div><b><a href="https://www.immigrationadvocates.org/nonprofit/legaldirectory/" target="_blank" rel="noopener">National Immigration Legal Services Directory</a></b>Nonprofits across the U.S. that help with immigration matters.</div>
+      <div><b><a href="https://www.immigrationlawhelp.org/" target="_blank" rel="noopener">ImmigrationLawHelp.org</a></b>Nonprofit immigration legal providers, searchable by ZIP code.</div>
+      <div><b><a href="https://www.justice.gov/eoir/list-pro-bono-legal-service-providers" target="_blank" rel="noopener">EOIR List of Pro Bono Legal Service Providers</a></b>Justice Department list of free legal providers, organized by immigration court.</div>
+      <div><b><a href="https://afghanevac.org/resources/" target="_blank" rel="noopener">AfghanEvac Resources</a></b>Legal education for Afghans in Dari, Pashto and English, plus a directory of legal help.</div>
+      <div><b><a href="https://ilsaa.acf.hhs.gov/resource-library/" target="_blank" rel="noopener">ILSAA Resource Library</a></b>Legal guides for Afghan arrivals in Dari, Pashto and English.</div>
+      <div><b><a href="https://ailalawyer.com/" target="_blank" rel="noopener">AILA Lawyer Search</a></b>Private immigration attorneys, searchable by language.</div>
+      <div><b><a href="https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams" target="_blank" rel="noopener">USCIS: Avoid Scams</a></b>How to spot immigration scams, find authorized help and report fraud.</div>
+    </div></div>
+  <div class="pager"><button data-go="legal">← Legal Framework</button><button data-go="needs">Basic Needs →</button></div>
+</div></div>
+
+<!-- NEEDS -->
+<div class="page" id="page-needs"><div class="wrap">
+  <span class="kick">How your community group can help · 02</span>
+  <h2>Basic Needs &amp; First Steps</h2>
+  <p><b>Federal support for newcomers has narrowed since 2025.</b> Community groups now fill gaps in food, housing and everyday paperwork that government programs once covered.</p>
+
+  <div class="sec" style="margin-top:36px">
+  <div class="phase s-green"><div class="top"><span class="kick">Food</span><h4>Food assistance has changed significantly</h4></div>
+    <p>In 2025, the federal budget law (H.R. 1) limited SNAP food benefits to citizens, green card holders and a few other groups. Refugees, asylees and humanitarian parolees who do not have green cards are no longer eligible. However, former refugees and asylees who now hold green cards, along with Afghan SIV holders, who arrive with green cards, remain eligible for SNAP without the usual five-year wait. A federal court has ruled that states may not deny SNAP food benefits to these groups. Families who were wrongly denied may be able to appeal or reapply.</p></div>
+  <div class="phase s-gold"><div class="top"><span class="kick">Cash</span><h4>Short-term cash help is limited</h4></div>
+    <p>Refugee Cash Assistance from the federal Office of Refugee Resettlement now lasts up to eight months for eligible newcomers, after being cut to four months in 2025.</p></div>
+  <div class="phase s-blue"><div class="top"><span class="kick">Housing &amp; paperwork</span><h4>Barriers beyond the rent</h4></div>
+    <p>Landlords often require a credit history, proof of income, a co-signer and a large deposit, so many Afghan families who lack these struggle to find housing. Families without a permanent address or other required documents face further hurdles, such as opening a bank account or getting a state ID. Unfamiliar systems can also make everyday tasks difficult, including signing a lease, paying utility bills, banking, recycling and calling 911.</p></div>
+  </div>
+
+  <details class="src"><summary>Sources</summary><ul><li>USDA, <i>SNAP noncitizen eligibility Q&amp;A</i></li><li>USCRI, <i>H.R. 1's impacts on refugees</i></li><li>Michigan Attorney General, <i>Court blocks unlawful SNAP eligibility guidance</i></li><li>Federal Register, <i>Change in eligibility period for Refugee Cash Assistance</i></li><li>Office of Refugee Resettlement, <i>Dear Colleague Letter 25-13</i></li></ul></details>
+  <div class="sec"><span class="kick">What your group can do</span><h2>Six Ways to Help</h2>
+    <ul class="res">
+      <li><b>Run a halal food pantry,</b> or partner with a local food bank to stock halal meat, rice, flour, cooking oil, tea, and lentils, the staples of Afghan cooking.</li>
+      <li><b>Recruit landlords</b> willing to rent to newcomers, offer to co-sign or guarantee leases, and raise a fund for deposits and first month's rent.</li>
+      <li><b>Hold a “welcome kit” drive</b> for mattresses, cookware, rugs, cleaning supplies, school supplies, and seasonal clothing, including winter coats.</li>
+      <li><b>Teach “how things work” workshops</b> on reading a lease, paying bills, using a bank card, avoiding scams, and calling 911.</li>
+      <li><b>Check benefits one family at a time.</b> Eligibility depends on each person's exact status. Refer families to your state refugee coordinator or a benefits counselor, and help them appeal if they believe a denial is wrong.</li>
+      <li><b>Assign a welcome team.</b> Two or three trained volunteers per family give one steady point of contact, which builds trust faster than rotating helpers.</li>
+    </ul></div>
+
+  <div class="sec"><span class="kick">Checklist for welcome teams</span><h2>The First 30, 60 and 90 Days</h2>
+    <p>Tick items off as you go. Progress is saved in this browser only and nothing is sent anywhere. Do not record any family's personal information here.</p>
+    <div class="prog" aria-hidden="true"><i id="prog"></i></div><p id="progtxt" style="font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)"></p>
+    <div class="cards3 chk" id="checklist" style="margin-top:14px">
+      <div class="tc"><div class="n">30</div><h4>First 30 days</h4>
+        <label><input type="checkbox" data-k="a1"><span>Safe housing with working utilities</span></label>
+        <label><input type="checkbox" data-k="a2"><span>Food for the household, including halal options</span></label>
+        <label><input type="checkbox" data-k="a3"><span>Social Security card application</span></label>
+        <label><input type="checkbox" data-k="a4"><span>Phone with a U.S. number and a map app</span></label>
+        <label><input type="checkbox" data-k="a5"><span>Health screening scheduled (see <a href="#health" data-go="health">Health</a>)</span></label>
+        <label><input type="checkbox" data-k="a6"><span>Connected to a legal provider (see <a href="#legalhelp" data-go="legalhelp">Legal Help</a>)</span></label></div>
+      <div class="tc"><div class="n">60</div><h4>Days 31 to 60</h4>
+        <label><input type="checkbox" data-k="b1"><span>Bank account opened</span></label>
+        <label><input type="checkbox" data-k="b2"><span>State ID or learner's permit</span></label>
+        <label><input type="checkbox" data-k="b3"><span>Children enrolled in school</span></label>
+        <label><input type="checkbox" data-k="b4"><span>Adults signed up for English classes</span></label>
+        <label><input type="checkbox" data-k="b5"><span>Work permit status confirmed</span></label></div>
+      <div class="tc"><div class="n">90</div><h4>Days 61 to 90</h4>
+        <label><input type="checkbox" data-k="c1"><span>Job search under way or job secured</span></label>
+        <label><input type="checkbox" data-k="c2"><span>Family can use transit or has a ride plan</span></label>
+        <label><input type="checkbox" data-k="c3"><span>Household budget reviewed together</span></label>
+        <label><input type="checkbox" data-k="c4"><span>Connected to a mosque, Afghan community group or cultural center</span></label></div>
+    </div></div>
+  <div class="pager"><button data-go="legalhelp">← Finding Legal Help</button><button data-go="health">Health &amp; Trauma Care →</button></div>
+</div></div>
+
+<!-- HEALTH -->
+<div class="page" id="page-health"><div class="wrap">
+  <span class="kick">How your community group can help · 03</span>
+  <h2>Healthcare, Mental Health &amp; Trauma-Informed Care</h2>
+  <p><b>Many Afghan newcomers lose public health coverage just as the stress of resettlement is at its height.</b></p>
+
+<figure class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/21st_TSC_gives_Afghan_evacuees_Measles_vaccine_(6844313).jpg?width=1000" alt="Afghan evacuees receiving measles vaccinations from U.S. Army medical staff" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Afghan evacuees receiving measles vaccinations from U.S. Army medical staff during resettlement.<span class="cr">Photo: U.S. Army, via Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:21st_TSC_gives_Afghan_evacuees_Measles_vaccine_(6844313).jpg" target="_blank" rel="noopener">Wikimedia Commons file page</a></span></figcaption></figure>
+
+  <div class="sec" style="margin-top:34px"><span class="kick">Health coverage</span>
+    <h3 style="margin-top:0">Three dates that matter</h3>
+    <p>Health coverage is one of the most urgent gaps for newcomers.</p>
+    <div class="cards3">
+      <div class="tc"><div class="n">I</div><h4>October 1, 2026</h4><p>Refugees, asylees and humanitarian parolees without green cards are no longer eligible for federally funded Medicaid or CHIP.</p></div>
+      <div class="tc"><div class="n">II</div><h4>January 1, 2027</h4><p>These groups will also lose financial help to buy insurance through the Affordable Care Act marketplace, though they can still buy a plan at full price.</p></div>
+      <div class="tc"><div class="n">III</div><h4>After a green card</h4><p>Once refugees, asylees and humanitarian parolees receive green cards, they can become eligible again for federally funded Medicaid or CHIP.</p></div>
+    </div>
+    <p style="margin-top:22px">Some states use their own funds to cover people who lost federal eligibility. New arrivals may also be eligible for Refugee Medical Assistance for up to eight months.</p>
+    <h3>Mental health needs</h3>
+    <p>Mental health needs are just as pressing. Many Afghan families have lived through violence, spent time in camps, and been separated from loved ones still in Afghanistan. Stress about legal status, money and other worries can make their mental health struggles worse. Emotional pain can also show up as physical symptoms, including headaches, tiredness or chest pain. Years of delayed or disrupted care can leave families with dental problems, vision loss, chronic illness and missed vaccinations.</p>
+  </div>
+
+  <details class="src"><summary>Sources</summary><ul><li>KFF, <i>Implementation of Medicaid immigrant eligibility restrictions</i></li><li>KFF, <i>Immigrant eligibility restrictions for ACA marketplace subsidies</i></li><li>SHVS, <i>H.R. 1's changes to non-citizen coverage FAQ</i></li><li>Federal Register, <i>Change in eligibility period for Refugee Medical Assistance</i></li></ul></details>
+  <div class="sec"><span class="kick">What your group can do</span><h2>Eight Ways to Help</h2>
+    <ul class="res">
+      <li><b>Map low-cost care near you.</b> Federally funded community health centers serve patients whether or not they have insurance and charge on a sliding scale based on income. Find one with the <a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA Find a Health Center tool</a>. Add free clinics, dental schools and hospital charity-care programs to your list.</li>
+      <li><b>Keep a list of providers</b> who speak Dari or Pashto or reliably use professional interpreters, and note which ones have female clinicians.</li>
+      <li><b>Offer appointment support:</b> rides, help with intake forms, and a trained volunteer who waits with the family.</li>
+      <li><b>Host health days</b> with a partner clinic for screenings, vaccines and health education. Hold separate sessions for women if the community prefers.</li>
+      <li><b>Make mental health support feel normal.</b></li>
+      <li><b>Create peer support circles,</b> such as a women's tea group or a men's walking group, led by trusted Afghan community members.</li>
+      <li><b>Post 911 and the 988 Suicide &amp; Crisis Lifeline</b> in your space. Callers to 988 can get free interpretation in more than 240 languages.</li>
+      <li><b>Refer to specialists for survivors of torture and war trauma.</b> The <a href="https://healtorture.org/healing-centers/" target="_blank" rel="noopener">HealTorture.org healing center map</a> lists specialized programs across the country.</li>
+    </ul>
+    <details class="src"><summary>Sources</summary><ul><li>HealthCare.gov, <i>Federally qualified health centers</i></li><li>SAMHSA, <i>988 Lifeline FAQs</i></li></ul></details></div>
+
+  <div class="sec"><span class="kick">Trauma-informed care</span><h2>Six Principles</h2>
+    <div class="call blue" style="margin-top:0"><p>A trauma-informed program, organization, or system recognizes the widespread impact of trauma, understands pathways to recovery, identifies signs and symptoms of trauma, and integrates this knowledge into its policies, procedures, and practices to actively resist retraumatization. It recognizes and responds to the lasting adverse effects of traumatic experiences through several principles:</p></div>
+    <div class="tw"><table class="rec">
+      <thead><tr><th>Principle</th><th>What it looks like</th></tr></thead>
+      <tbody>
+        <tr><td>Safety</td><td>Meet in calm, private, familiar spaces. Avoid surprise visits, uniforms, or anything that feels like an interrogation.</td></tr>
+        <tr><td>Trustworthiness and transparency</td><td>Explain who you are, what you can and cannot do, and what happens next. Keep every promise, or don't make it.</td></tr>
+        <tr><td>Peer support</td><td>Involve Afghan community members who have resettled successfully as mentors and co-leaders.</td></tr>
+        <tr><td>Collaboration and mutuality</td><td>Make decisions with families, not for them. Ask, “What would help most?”</td></tr>
+        <tr><td>Empowerment, voice and choice</td><td>Offer options and respect the answer, including “no.” Build on each family's skills and strengths.</td></tr>
+        <tr><td>Cultural, historical and gender issues</td><td>Respect faith, family roles and gender preferences. Learn the history of war and displacement families have lived through.</td></tr>
+      </tbody></table></div>
+    <details class="src"><summary>Sources</summary><ul><li>SAMHSA, <i>Trauma-informed approaches and programs</i></li></ul></details>
+    <h3>Trauma-informed guidelines for volunteers</h3>
+    <ul class="res">
+      <li>Let people share only what they choose, at their own pace.</li>
+      <li>Listen more than you speak. Silence is fine.</li>
+      <li>Watch for signs of distress, such as shaking, shutting down, or sudden anger, and pause or change the subject.</li>
+      <li><b>Protect privacy.</b> Never share a family's story, photo, or location without clear permission.</li>
+      <li>Take care of yourself and debrief with your team. Hearing hard stories affects helpers too.</li>
+    </ul></div>
+  <div class="pager"><button data-go="needs">← Basic Needs</button><button data-go="work">Work &amp; School →</button></div>
+</div></div>
+
+<!-- WORK -->
+<div class="page" id="page-work"><div class="wrap">
+  <span class="kick">How your community group can help · 04</span>
+  <h2>Employment &amp; Education</h2>
+  <p><b>Finding stable work often starts with a long wait.</b></p>
+  <figure class="ph" style="max-width:820px"><img style="height:auto;max-height:none" src="afghan-grant-event.jpg" alt="Nine people standing on a stage holding a large ceremonial check for the Afghan Entrepreneurship Grant, in front of a slide announcing a March 6, 2026 celebration" loading="lazy"><figcaption>A March 2026 celebration marking a $20,000 Afghan Entrepreneurship Grant, the launch of a women's volleyball team, and a sewing class graduation, hosted by the Afghan Support Program of the International Institute of St. Louis.<span class="cr">Photo: <a href="https://afghancenter.org" target="_blank" rel="noopener">afghancenter.org</a></span></figcaption></figure>
+  <div class="cols-main" style="margin-top:30px">
+    <div>
+      <h3 style="margin-top:0">Employment</h3>
+      <p>Asylum seekers must wait 150 days after filing their asylum application before they can apply for a work permit. The initial work permit costs $570, and no fee waiver is available. In February 2026, the federal government proposed extending the wait to 365 days, but the change has not taken effect. Without a work permit, families may go months without legal income.</p>
+      <p>Even once they can work, many skilled professionals must start over. Doctors, engineers, teachers, interpreters and military officers often begin in warehouse, rideshare or food-service jobs, either because U.S. employers don't recognize their credentials or because their diplomas and transcripts were left behind.</p>
+    </div>
+    <div class="panel">
+      <div class="stat"><div class="big">150 days</div><div class="lbl">Wait before applying for a work permit</div><p>After filing an asylum application.</p></div>
+      <div class="stat"><div class="big">$570</div><div class="lbl">Initial work permit fee</div><p>No fee waiver available.</p></div>
+      <div class="stat"><div class="big">365 days</div><div class="lbl">Proposed wait (not in effect)</div><p>Proposed February 2026.</p></div>
+    </div>
+  </div>
+  <h3>Education</h3>
+  <p>Education gaps are another challenge, especially for girls. Since September 2021, the Taliban has barred girls from formal education beyond sixth grade. An estimated 2.4 million Afghan girls have been shut out of secondary school. Many Afghan girls arrive in the United States behind in school, and time spent in transit and in camps can widen that gap.</p>
+  <p>Some Afghan women are also entering the workforce for the first time and may experience culture shock. They may prefer to avoid mostly male workplaces or night shifts.</p>
+
+  <details class="src"><summary>Sources</summary><ul><li>CBS News, <i>Proposed restrictions on asylum seekers' work permits</i></li><li>Federal Register, <i>FY 2027 H.R. 1 fee adjustments</i></li><li>Federal Register, <i>Employment authorization reform for asylum applicants</i></li><li>UNICEF, <i>More than 2.6 million girls in Afghanistan denied secondary education</i></li><li>PBS NewsHour/AP, <i>2.4 million Afghan girls shut out of secondary school</i></li><li>Switchboard and CORE, <i>Afghans: An Introduction for Service Providers</i></li></ul></details>
+  <div class="sec"><span class="kick">What your group can do</span><h2>Ways to Help</h2>
+    <div class="cards3">
+      <div class="tc"><div class="n">I</div><h4>For adults looking for work</h4><ul>
+        <li><b>Build an employer network.</b> Recruit local businesses, including employers in your own membership, willing to interview newcomers.</li>
+        <li><b>Offer job-readiness workshops</b> on U.S.-style resumes, interview practice, workplace norms, and workers' rights.</li>
+        <li><b>Pair professionals with mentors</b> in the same field to map a path back into their career.</li>
+        <li><b>Help with credential evaluation.</b> The <a href="https://www.wes.org/partners/global-talent-bridge/wes-gateway-overview" target="_blank" rel="noopener">WES Gateway Program</a> evaluates the education of displaced people who cannot get official academic records. <a href="https://www.upwardlyglobal.org/" target="_blank" rel="noopener">Upwardly Global</a> offers free career programs for immigrants, refugees, and asylees with professional backgrounds.</li>
+        <li><b>Make the waiting period count.</b> Offer English classes, skills training, and volunteer roles so the time is not lost.</li></ul></div>
+      <div class="tc"><div class="n">II</div><h4>For children and students</h4><ul>
+        <li><b>Help with school enrollment.</b> Every child in the United States has the right to a free public K-12 education regardless of immigration status, under the Supreme Court's decision in <i>Plyler v. Doe</i> (1982).</li>
+        <li><b>Run a homework club</b> with tutors, especially for English and math, and a quiet place to study.</li>
+        <li><b>Connect families to school staff,</b> such as ESL teachers and school social workers, and explain how report cards, parent-teacher conferences, and school apps work.</li>
+        <li><b>Support girls who missed school</b> with extra tutoring, mentoring from Afghan women, and encouragement for their families.</li>
+        <li><b>Help older youth and adults</b> with GED classes, community college applications, and scholarships.</li></ul></div>
+      <div class="tc"><div class="n">III</div><h4>For English learners</h4><ul>
+        <li><b>Host conversation circles</b> with snacks and childcare, separated by gender if families prefer.</li>
+        <li><b>Match conversation partners</b> for weekly one-on-one practice.</li>
+        <li><b>Teach practical English</b> for the doctor's office, pharmacy, bus, bank, and workplace.</li></ul></div>
+    </div></div>
+  <div class="pager"><button data-go="health">← Health</button><button data-go="language">Language →</button></div>
+</div></div>
+
+<!-- LANGUAGE -->
+<div class="page" id="page-language"><div class="wrap">
+  <span class="kick">How your community group can help · 05</span>
+  <h2>Language</h2>
+  <p><b>The most useful thing your community group can do is reach families in the language and format they actually use.</b></p>
+  <p>Language needs vary from family to family. The main languages in Afghanistan are Dari and Pashto, and some families also speak Uzbek, Turkmen or other languages at home.</p>
+<div class="tr8" id="tr8">
+    <div class="tr8-top"><span class="en">Pick a phrase</span>
+      <div class="tr8-lang" role="group" aria-label="Language"><button type="button" data-l="dari" aria-pressed="true">Dari</button><button type="button" data-l="pashto" aria-pressed="false">Pashto</button></div></div>
+    <div class="tr8-chips" id="tr8chips"></div>
+    <div class="tr8-out">
+      <span class="tr8-ph" id="tr8en"></span>
+      <span class="tr8-ar" id="tr8ar" dir="rtl"></span>
+      <span class="tr8-rom" id="tr8rom"></span>
+      <span class="tr8-snd" id="tr8snd"></span>
+      <button type="button" class="tr8-play" id="tr8play">&#9654; Listen</button>
+      <span class="tr8-msg" id="tr8msg"></span>
+    </div>
+  </div>
+  <p class="phrnote">Spellings in English letters vary. Audio uses your device's built-in voice, which may not be available for every language. Ask a Dari or Pashto speaker to check any phrase before you print it on signs or flyers.</p>
+  <div class="call"><span class="kick">Federal language support is shifting</span><p>A March 2025 executive order made English the official language of the United States and revoked a 25-year-old order requiring federal agencies to serve people with limited English. The order did not require agencies to stop translated services. Health care and other service providers must still follow other laws that require language access. In practice, families may need to ask clearly for an interpreter.</p></div>
+
+  <details class="src"><summary>Sources</summary><ul><li>Switchboard and CORE, <i>Afghans: An Introduction for Service Providers</i></li><li>Federal Register, Executive Order 14224</li><li>KFF, <i>How the official English order could affect people with limited English proficiency</i></li></ul></details>
+  <div class="sec"><span class="kick">What your group can do</span><h2>Six Ways to Help</h2>
+    <ul class="res">
+      <li><b>Ask each family about language and format</b> at your first meeting, including whether they prefer text messages, voice notes, or phone calls, and record the answer.</li>
+      <li><b>Recruit bilingual community members</b> and train them in confidentiality, accuracy, and staying neutral. Consider ethnic and gender matching when you pair interpreters with families. Match by gender when interpreting for women on health or personal matters.</li>
+      <li><b>Communicate the way families do.</b> Ask which messaging app each family uses. Short voice notes and videos in Dari and Pashto reach people who cannot read.</li>
+      <li><b>Translate your key materials,</b> such as your welcome sheet, emergency numbers, and event flyers, and have a native speaker check every translation.</li>
+      <li><b>Give families an “I need an interpreter” card</b> in English that names their language, to show at hospitals, schools, and government offices.</li>
+      <li><b>Use free translated resources</b> from <a href="https://usahello.org/afghan-resource-center/us-immigration/" target="_blank" rel="noopener">USAHello</a>, the <a href="https://ilsaa.acf.hhs.gov/resource-library/" target="_blank" rel="noopener">ILSAA Resource Library</a> and <a href="https://afghanevac.org/resources/" target="_blank" rel="noopener">AfghanEvac</a>, which publish guidance in Dari and Pashto.</li>
+    </ul></div>
+  <div class="sec"><span class="kick">Quick guide for volunteers</span><h2>Working With an Interpreter</h2>
+    <ol class="stp">
+      <li>Brief the interpreter before the meeting on the topic and any sensitive subjects.</li>
+      <li>Speak directly to the family member, not to the interpreter, and look at them while you talk.</li>
+      <li>Use short sentences and pause often so everything gets interpreted.</li>
+      <li>Avoid slang, idioms and jargon.</li>
+      <li>Check understanding by asking the person to describe the next steps in their own words.</li>
+      <li>Remind everyone that what is said stays confidential.</li>
+      <li>Debrief with the interpreter afterward, especially after a difficult conversation.</li>
+    </ol></div>
+  <div class="pager"><button data-go="work">← Work &amp; School</button><button data-go="home">Back to Home →</button></div>
+</div></div>
+
+</main>
+
+<footer>
+  <div class="dari"><span lang="fa" dir="rtl">خوش آمدید</span> &nbsp;·&nbsp; <span lang="ps" dir="rtl">ښه راغلاست</span></div>
+  This website was created by University of Pennsylvania Law School students as part of a Refugee Law class in 2026:<br>
+  <span id="authors2">Sofia Boubsis, Emerson Monks, Rachel Song</span> · Last updated: December 2026<br>
+  For a list of nonprofits in the U.S. that help people with immigration matters, please click here for a list of <a href="https://www.immigrationadvocates.org/nonprofit/legaldirectory/" target="_blank" rel="noopener">National Immigration Legal Services Directory</a>
+  <div class="legal">General information only, not legal advice. Immigration policy is changing quickly; confirm current rules with a qualified immigration lawyer or accredited representative.</div>
+</footer>
+
+<script>
+(function(){
+  var pages=['home','background','legal','legalhelp','needs','health','work','language'];
+  var titles={home:'Home',background:'Background',legal:'Legal Framework',legalhelp:'Finding Legal Help',needs:'Basic Needs',health:'Health & Trauma Care',work:'Work & School',language:'Language'};
+  var current=null;
+  function animate(){}
+  function show(route,fromHash){
+    var parts=(route||'home').replace('#','').split('/'),p=parts[0],sub=parts[1];
+    if(pages.indexOf(p)<0){p='home';sub=null}
+    var changed=p!==current;
+    document.querySelectorAll('.page').forEach(function(e){e.classList.toggle('show',e.id==='page-'+p)});
+    document.querySelectorAll('nav.tabs button').forEach(function(b){
+      var on=b.getAttribute('data-go')===p;b.classList.toggle('active',on);
+      if(on){b.scrollIntoView({inline:'center',block:'nearest'})}
+    });
+    current=p;
+    document.title=(p==='home'?'Afghan Families: A Welcome Toolkit':titles[p]+' | Afghan Families: A Welcome Toolkit');
+    var h='#'+p+(sub?'/'+sub:'');
+    if(location.hash!==h)history.pushState(null,'',h);
+    var tgt=sub==='pathways'?document.getElementById('lg-pathways'):null;
+    if(tgt){setTimeout(function(){tgt.scrollIntoView({behavior:'smooth'})},40)}
+    else if(changed||!fromHash){window.scrollTo(0,0)}
+    animate();
+  }
+  document.addEventListener('click',function(e){
+    var g=e.target.closest('[data-go]');
+    if(g){e.preventDefault();show(g.getAttribute('data-go'))}
+  });
+  window.addEventListener('hashchange',function(){show(location.hash,true)});
+
+  /* stat switcher */
+  document.querySelectorAll('#sw .tb button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('#sw .tb button').forEach(function(x){x.classList.toggle('on',x===b)});
+    document.querySelectorAll('#sw .pane').forEach(function(p){p.classList.toggle('on',p.id===b.getAttribute('data-p'))});
+    animate();
+  })});
+
+  /* glossary search */
+  var gs=document.getElementById('gsearch');
+  gs.addEventListener('input',function(){
+    var q=gs.value.trim().toLowerCase(),n=0;
+    document.querySelectorAll('#gloss .gl').forEach(function(c){var m=!q||c.textContent.toLowerCase().indexOf(q)>-1;c.style.display=m?'':'none';if(m)n++});
+    document.getElementById('gnone').style.display=n?'none':'block';
+  });
+
+  /* checklist (saved locally in this browser only) */
+  var boxes=document.querySelectorAll('#checklist input'),KEY='afghan-toolkit-checklist',saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  boxes.forEach(function(b){b.checked=!!saved[b.getAttribute('data-k')]});
+  function upd(){var d=0;boxes.forEach(function(b){if(b.checked)d++});
+    document.getElementById('prog').style.width=(d/boxes.length*100)+'%';
+    document.getElementById('progtxt').textContent=d+' of '+boxes.length+' steps complete'}
+  boxes.forEach(function(b){b.addEventListener('change',function(){saved[b.getAttribute('data-k')]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}upd()})});
+  upd();
+
+  show(location.hash||'home',true);
+})();
+</script>
+<script>
+(function(){
+  var P=[
+   ['Hello',['سلام','salām','sah-LAAM'],['سلام','salām','sah-LAAM']],
+   ['Peace be upon you',['السلام علیکم','as-salāmu ʿalaykum','as-sa-LAA-moo a-LAY-koom'],['السلام علیکم','as-salāmu ʿalaykum','as-sa-LAA-moo a-LAY-koom']],
+   ['Welcome',['خوش آمدید','khosh āmadid','khosh aa-ma-DEED'],['ښه راغلاست','sha raghlāst','shah rah-GHLAAST']],
+   ['Thank you',['تشکر','tashakor','ta-sha-KOR'],['مننه','manana','ma-NA-na']],
+   ['Please',['لطفاً','lotfan','LOT-fan'],['مهرباني وکړئ','mehrabāni wakṛai','meh-rah-BAA-nee wa-KRAI']],
+   ['How are you?',['چطور هستید؟','chetor hastid?','che-TOR has-TEED'],['څنګه یاست؟','tsanga yāst?','TSANG-ga YAAST']],
+   ['Do you need help?',['کمک می‌خواهید؟','komak mikhāhid?','ko-MAK mee-khaa-HEED'],['مرسته غواړئ؟','marasta ghwārai?','ma-RAS-ta GHWAA-rai']]
+  ];
+  var root=document.getElementById('tr8'); if(!root) return;
+  var lang='dari', idx=0;
+  var chips=document.getElementById('tr8chips'), ar=document.getElementById('tr8ar'), rom=document.getElementById('tr8rom'),
+      snd=document.getElementById('tr8snd'), en=document.getElementById('tr8en'), play=document.getElementById('tr8play'), msg=document.getElementById('tr8msg');
+  var synth=window.speechSynthesis||null, voices=[];
+  function loadVoices(){ if(synth){ try{voices=synth.getVoices()||[];}catch(e){voices=[];} } render(); }
+  function findVoice(){
+    var codes= lang==='dari' ? ['fa','prs'] : ['ps'];
+    for(var c=0;c<codes.length;c++){
+      for(var i=0;i<voices.length;i++){ var l=(voices[i].lang||'').toLowerCase().replace('_','-'); if(l===codes[c]||l.indexOf(codes[c]+'-')===0) return voices[i]; }
+    }
+    return null;
+  }
+  function render(){
+    var d=P[idx][lang==='dari'?1:2];
+    en.textContent=P[idx][0]+' · '+(lang==='dari'?'Dari':'Pashto');
+    ar.textContent=d[0]; ar.setAttribute('lang',lang==='dari'?'fa':'ps');
+    rom.textContent=d[1]; snd.textContent='Sounds like: '+d[2];
+    var v=findVoice();
+    play.disabled=!v;
+    msg.textContent = v ? '' : (synth ? 'Audio for '+(lang==='dari'?'Dari':'Pashto')+' is not available on this device. Use the "Sounds like" guide above.' : 'Audio is not supported in this browser. Use the "Sounds like" guide above.');
+  }
+  P.forEach(function(p,i){
+    var b=document.createElement('button'); b.type='button'; b.textContent=p[0]; b.setAttribute('aria-pressed',i===0?'true':'false');
+    b.addEventListener('click',function(){ idx=i; Array.prototype.forEach.call(chips.children,function(c,j){c.setAttribute('aria-pressed',j===i?'true':'false');}); render(); });
+    chips.appendChild(b);
+  });
+  Array.prototype.forEach.call(root.querySelectorAll('.tr8-lang button'),function(b){
+    b.addEventListener('click',function(){ lang=b.getAttribute('data-l'); Array.prototype.forEach.call(root.querySelectorAll('.tr8-lang button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');}); render(); });
+  });
+  play.addEventListener('click',function(){
+    var v=findVoice(); if(!v||!synth) return;
+    try{ synth.cancel(); var u=new SpeechSynthesisUtterance(P[idx][lang==='dari'?1:2][0]); u.voice=v; u.lang=v.lang; u.rate=.85; synth.speak(u);}catch(e){}
+  });
+  if(synth){ loadVoices(); if(synth.addEventListener) synth.addEventListener('voiceschanged',loadVoices); else synth.onvoiceschanged=loadVoices; } else render();
+})();
+</script>
+</body>
+</html>
